@@ -54,7 +54,15 @@ Frappy_bird
 
 ## Screenshots
 
-(Add screenshots here later if you want)
+### Game Start
+![Game Start](Screenshot%20(162).png)
+
+### Gameplay
+![Gameplay](Screenshot%20(163).png)
+
+### Game Over
+![Game Over](Screenshot%20(164).png)
+
 
 ---
 
